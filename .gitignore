@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+uvicorn.out.log
+uvicorn.err.log
